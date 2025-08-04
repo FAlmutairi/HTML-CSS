@@ -1,0 +1,234 @@
+
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background-color: #F1F1F7;
+  color: #333;
+}
+
+/* Header */
+header{
+  height: 70px;
+  width: 100%;
+  background-color: #FFFFFF;
+  overflow: hidden;
+  color: #F1F1F7;
+  display: inline-flexbox;
+  padding: 10px;
+  }
+  .h1-header{
+     /* background-color: #474B94; */
+    margin-right: 50px;
+    margin-top: 8px;
+    font-size: 20px;
+    font-family: "Rubik", sans-serif;
+    font-optical-sizing: auto;
+    border-left: 1px solid #989FA6;
+    padding-left: 20px;
+    color: #474B94;
+    width: 150px;
+    padding: 15px;
+  }
+  .backHome{
+    float: left;
+    color: #989FA5;
+    align-items: center;
+    margin-top: -45px;
+    margin-left: 65px;
+    text-decoration: none;
+    font-size: 12px;
+    font-family: "Rubik", sans-serif;
+    font-optical-sizing: auto;
+    }
+main{
+    /* background-color: cornflowerblue; */
+    overflow: hidden;
+    width: 100%;
+    height: 100%;
+    align-items: center;
+    text-align: center;
+    margin-top: 0px;
+    }
+  .sectionOne{
+    /* background-color: cornflowerblue; */
+    overflow: hidden;
+    width: 100%;
+    height: 100%;
+    display: block;
+    }
+    .h2-sectionOne{
+      overflow: hidden;
+      /* background-color: red;  */
+      font-size: 32px;
+      font-family: "Rubik", sans-serif;
+      font-optical-sizing: auto;
+      color: #474B94;
+      margin-top: 60px;
+      }
+    .p-sectionOne{
+      /* background-color: red; */
+      font-size: 16px;
+      font-family: "Rubik", sans-serif;
+      font-optical-sizing: auto;
+      
+      color: #333;
+      margin-top: -10px;
+      }
+
+      .sectionForm{
+         background-color: #FFFFFF; 
+         overflow: hidden;
+         width: 30%;
+         margin-right: 650px;
+         padding: 20px;
+         margin-top: 20px;
+         border-radius: 8px;
+      }
+.h3{
+  font-size: 20px;
+      font-family: "Rubik", sans-serif;
+      font-optical-sizing: auto;
+}
+  input, textarea{
+  width: 50%;
+  padding: 15px;
+  /* margin: 5px 0 22px 0; */
+  display: block; 
+  border: none;
+  background: #f1f1f1;
+  font-size: 10px;
+  font-family: "Rubik", sans-serif;
+  font-style: normal;
+  border-radius: 8px;
+  margin: 12px;
+  margin-right:135px;
+   }
+
+   button {
+  background-color: #484A8A;
+  color: white;
+  border: none;
+  padding: 10px;
+  width: 50%;
+  border-radius: 8px;
+  height: 45px;
+  font-size: 14px;
+  font-family: "Rubik", sans-serif;
+  font-style: normal;
+  margin-top: 20px;
+  margin-bottom: 25px;
+}
+
+
+
+.h3-info{
+ font-size: 14px;
+  font-family: "Rubik", sans-serif;
+  font-style: normal;
+  color: #333;
+}
+.p-info{
+  font-size: 12px;
+  font-family: "Rubik", sans-serif;
+  font-style: normal;
+  color: #989FA5;
+}
+     /* .section-we-are-here-h2{
+        background-color:aquamarine; 
+        font-size: 24px;
+        font-family: "Rubik", sans-serif;
+        font-style: normal;
+        width: 50%;
+        text-align: center;
+        color: #585E72;
+          
+      }
+      .section-we-are-here-p{
+         background-color:aquamarine; 
+       font-size: 14px;
+       font-family: "Rubik", sans-serif;
+       font-style: normal;
+        width: 50%;
+       text-align: center;
+        color: #585E72;
+        /margin-top: -15px;
+      }
+.section-contact-form{
+  background-color: #FFFFFF;
+  /* box-shadow: 0 2px 6px rgba(0,0,0,0.1); 
+  border-radius: 15px;
+  padding: 10px;
+  width: 30%;
+  padding-right: 10px;
+  margin-right: 22px;
+  height: 380px;
+  margin-top: 30px;
+  
+}
+.h3{
+ text-align: center; 
+ font-size: 14px;
+       font-family: "Rubik", sans-serif;
+       font-style: normal;
+ width: 100%;
+ /* background-color: aquamarine; 
+}
+form{
+  /* background-color: #FFFFFF; */
+  /* background-color: aquamarine; 
+  text-align: center;
+   align-items: center; 
+}
+
+input ,textarea {
+  width: 82%;
+  padding: 15px;
+  margin: 5px 0 22px 0;
+  display: block; 
+  border: none;
+  background: #f1f1f1;
+  font-size: 10px;
+  font-family: "Rubik", sans-serif;
+  font-style: normal;
+  border-radius: 8px;
+  margin: 12px;
+ 
+}
+
+button {
+  background-color: #484A8A;
+  color: white;
+  border: none;
+  padding: 10px;
+  width: 85%;
+  border-radius: 8px;
+  height: 45px;
+  font-size: 14px;
+  font-family: "Rubik", sans-serif;
+  font-style: normal;
+}
+
+
+.section-info{
+ background-color: #FFFFFF;
+  /* box-shadow: 0 2px 6px rgba(0,0,0,0.1); 
+  border-radius: 15px;
+
+  font-size: 12px;
+  font-family: "Rubik", sans-serif;
+  font-style: normal;
+  text-align: center;
+} */
+footer{
+  font-size: 12px;
+  font-family: "Rubik", sans-serif;
+  font-style: normal;
+  text-align: center;
+  margin-top: 60px;
+  color: #989FA5;
+  }
+
+
+
+

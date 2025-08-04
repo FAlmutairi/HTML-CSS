@@ -1,0 +1,219 @@
+
+body {
+  font-family: "Rubik", sans-serif;
+  margin: 0;
+  /* background-color: #F1F1F7; */
+  background-color: #fff;
+  color: #232C37;
+  
+}
+/* Header */
+header{
+  height: 70px;
+  width: 100%;
+  background-color: #FFFFFF;
+  overflow: hidden;
+  color: #F1F1F7;
+  display: flex;
+  }
+  .div-header-h1{
+    width: 150px;
+    height: 100%;
+    color: #333;
+    /* background-color: #5c5fb6; */
+    margin: 0;
+    display: block;
+    text-align: center;
+    padding: 7px;
+    margin-right: 15px;
+    }
+    .logo-platform{
+      width: 35px;
+      height: 35px;
+    }
+    .header-h1{
+      font-size: 12px;
+      margin-top: 0px;
+      color: #272847;
+    }
+    /* nav */
+  nav{
+    /* background-color: aqua; */
+    overflow: hidden;
+    width: 770px;
+    height: 100%; 
+    list-style-type: none;
+    }
+    ul{
+      /* background-color: red;  */
+      margin: 0px;
+      margin-top: 25px;
+      }
+      li{
+        display: inline;
+        margin: 15px;
+        
+        }
+        a{
+         text-decoration: none; 
+         color: #989FA6;
+         font-size: 13px;
+        }
+
+/* Main CSS */
+
+main{
+  /* background-color: #232C37; */
+  overflow: hidden;
+  display: flex; 
+  width: 100%;
+  height: 100%;
+  }
+  .container{
+    /* background-color: cornflowerblue; */
+    overflow: hidden;
+    width: 75%;
+    height: 100%;
+    }
+    .sectionOne{
+      /* background-color: rebeccapurple; */
+      overflow: hidden;
+      height: 250px;
+      padding: 35px;
+      
+      }
+      .h2-SectionOne{
+        /* background-color: aqua; */
+        margin-top: 150px;
+        font-size: 36px;
+        font-family: "Rubik", sans-serif;
+        font-optical-sizing: auto;
+        color:#484A8A;
+        margin-right: 60px;
+        }
+        .p-SectionOne{
+          margin-top: -15px;
+          /* background-color: aqua; */
+          font-size: 14px;
+          font-family: "Rubik", sans-serif;
+          font-optical-sizing: auto;
+          color: #989FA6;
+          margin-right: 60px;
+        }
+    .sectionTwo{
+      /* background-color: rebeccapurple; */
+      width: 90%;
+      overflow: hidden;
+      /* padding-right: 60px; */
+      margin-right: 25px;
+      border-radius: 10px;
+      }
+      .h2-sectionTwo{
+        margin-right:15px;
+        color: #474B94;
+      }
+      article{
+        width: 45%;
+        margin-right: 15px;
+        background-color: #F1F1F7;
+        display: inline-block;
+        overflow: hidden;
+        padding: 15px;
+        border-radius: 10px;
+        }
+        .h3-boxOne, .h3-boxTwo{
+          color: #26A674;
+          
+        }
+        .p-boxOne, .p-boxTwo{ 
+          color: #989FA6;
+        }
+        
+
+  .sectionThree{
+    /* background-color: #26A674; */
+    /* display: block; */
+    overflow: hidden;
+    background-color: #fff;
+    height: 100%;
+    text-align: center;
+    align-items: center; 
+    padding: 20px;
+    width: 84%;
+    margin-right: 40px;
+    margin-top: 25px;
+    border-radius: 10px;
+    }
+    .h2-sectionThree{
+    text-align: center;
+    color: #232C37;
+    /* background-color: #474B94; */
+    }
+    form{
+      /* background-color: blueviolet; */
+      width: 50%;
+      padding: 15px;
+      border-radius: 10px;
+      align-items: center;
+      margin-right: 218px;
+      }
+      input {
+        width: 30%;
+        padding: 15px;
+        display: inline; 
+        border: none;
+        background: #f1f1f1;
+        font-size: 12px;
+        font-family: "Rubik", sans-serif;
+        font-style: normal;
+        border-radius: 8px;
+        margin: 12px;
+        }
+      textarea{
+        width: 72%;
+        padding: 15px;
+        display: inline; 
+        border: none;
+        background: #f1f1f1;
+        font-size: 12px;
+        font-family: "Rubik", sans-serif;
+        font-style: normal;
+        border-radius: 8px;
+        margin: 12px;
+        height: 50px;
+      }
+      button{
+        background-color: #484A8A;
+        color: white;
+        border: none;
+        padding: 10px;
+        width: 80%;
+        border-radius: 8px;
+        height: 45px;
+        font-size: 14px;
+        font-family: "Rubik", sans-serif;
+        font-style: normal;
+        }
+  .sectionFour{
+    /* background-color:chartreuse; */
+    overflow: hidden;
+    width: 50%;
+    }
+    .img-sectionFour{
+      width: 100%;
+      align-items: center;
+    }
+
+
+
+
+/* Footer CSS */
+footer{
+  font-size: 12px;
+  font-family: "Rubik", sans-serif;
+  font-style: normal;
+  text-align: center;
+  /* margin-top: -20px; */
+  color: #989FA5;
+  margin-top: 30px;
+  }

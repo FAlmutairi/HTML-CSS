@@ -1,0 +1,181 @@
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background-color: #F1F1F7;
+  color: #333;
+}
+/* .container {
+  max-width: 960px;
+  margin: auto;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+} */
+
+
+/* Header */
+header{
+  height: 70px;
+  width: 100%;
+  background-color: #FFFFFF;
+  overflow: hidden;
+  color: #F1F1F7;
+  display: inline-flexbox;
+  padding: 10px;
+  }
+  .h1-header{
+    margin-right: 50px;
+    margin-top: 8px;
+    font-size: 20px;
+    font-family: "Rubik", sans-serif;
+    font-optical-sizing: auto;
+    border-left: 1px solid #989FA6;
+    padding-left: 20px;
+    color: #474B94;
+   
+    width: 250px;
+    padding: 15px;
+  }
+  .backHome{
+    float: left;
+    color: #989FA5;
+    align-items: center;
+    margin-top: -45px;
+    margin-left: 65px;
+    text-decoration: none;
+    font-size: 12px;
+    font-family: "Rubik", sans-serif;
+    font-optical-sizing: auto;
+    }
+
+main{ 
+  /* background-color: #232C37; */
+  overflow: hidden;
+  width: 100%;
+  height: 100%;
+  
+  }
+  .sectionOne{
+    /* background-color: cornflowerblue; */
+    overflow: hidden;
+    width: 100%;
+    height: 100%;
+    align-items: center;
+    text-align: center;
+    margin-top: 60px;
+    }
+    .h2-sectionOne{
+      /* background-color: red; */
+      font-size: 20px;
+      font-family: "Rubik", sans-serif;
+      font-optical-sizing: auto;
+      /* text-align: ; */
+      }
+
+      ul{
+        /* background-color:aquamarine; */
+        overflow: hidden;
+        /* padding: 5px; */
+        }
+        li{
+          display: inline-block;
+          margin-right: 15px;
+          height: 75%;
+          width: 170px;
+          background-color: #FFFFFF;
+          padding: 15px;
+          border-radius: 8px;
+          }
+          
+          .imgCoursee{
+            width: 35px;
+            }
+          .p-imgCoursee{
+            text-align: center;
+            color: #989FA6;
+            font-size: 12px;
+            font-family: "Rubik", sans-serif;
+            font-optical-sizing: auto;
+          }
+
+
+.sectionTwo{
+  /* background-color: cornflowerblue; */
+  overflow: hidden;
+  width: 100%;
+  /* display: inline-block; */
+  justify-content: center;  /* توسيط أفقي */
+  align-items: center;  
+  margin-top: 0px;
+  text-align: center;
+  }
+.h2-sectionTwo{
+  font-size: 20px;
+  font-family: "Rubik", sans-serif;
+  font-optical-sizing: auto;
+   }
+table{
+  border-collapse: collapse;
+  /* background-color: #f2 */
+  display: inline-table; 
+  width: 60%;
+ border-radius: 8px;
+  overflow: hidden;
+font-size: 14px;
+  font-family: "Rubik", sans-serif;
+  font-optical-sizing: auto;
+  }
+  th, td{
+    padding: 16px;
+  }
+ 
+  /* كل سطر زوجي بلون */
+tr:nth-child(even) {
+  background-color: #f2f2f2;
+}
+
+/* كل سطر فردي بلون مختلف */
+tr:nth-child(odd) {
+  background-color: #ffffff;
+}
+  th{
+    background-color: #484A8A;
+    font-size: 14px;
+    font-family: "Rubik", sans-serif;
+    font-optical-sizing: auto;
+    color: #FFFFFF;
+     
+     }
+
+
+
+.sectionThree{
+    /* background-color: cornflowerblue; */
+  overflow: hidden;
+  width: 100%;
+  /* display: inline-block; */
+  justify-content: center;  /* توسيط أفقي */
+  align-items: center;  
+  margin-top: 0px;
+  text-align: center;
+  font-size: 14px;
+  font-family: "Rubik", sans-serif;
+  font-optical-sizing: auto;
+   }
+video {
+  max-width: 100%;           /* يخليه responsive */
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); /* ظل بسيط */
+}
+/* Footer CSS */
+footer{
+  font-size: 12px;
+  font-family: "Rubik", sans-serif;
+  font-style: normal;
+  text-align: center;
+  /* margin-top: -20px; */
+  color: #989FA5;
+  margin-top: 30px;
+  }

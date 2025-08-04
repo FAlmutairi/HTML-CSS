@@ -1,0 +1,119 @@
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background-color: #F1F1F7;
+  color: #333;
+}
+
+/* Header */
+header{
+  height: 70px;
+  width: 100%;
+  background-color: #FFFFFF;
+  overflow: hidden;
+  color: #F1F1F7;
+  display: inline-flexbox;
+  padding: 10px;
+  }
+  .h1-header{
+     /* background-color: #474B94; */
+    margin-right: 50px;
+    margin-top: 8px;
+    font-size: 20px;
+    font-family: "Rubik", sans-serif;
+    font-optical-sizing: auto;
+    border-left: 1px solid #989FA6;
+    padding-left: 20px;
+    color: #474B94;
+    width: 150px;
+    padding: 15px;
+  }
+  .backHome{
+    float: left;
+    color: #989FA5;
+    align-items: center;
+    margin-top: -45px;
+    margin-left: 65px;
+    text-decoration: none;
+    font-size: 12px;
+    font-family: "Rubik", sans-serif;
+    font-optical-sizing: auto;
+    }
+
+main{
+    /* background-color: cornflowerblue; */
+    overflow: hidden;
+    width: 100%;
+    height: 100%;
+    align-items: center;
+    text-align: center;
+    margin-top: 0px;
+    }
+section{
+  /* background-color: #474B94; */
+  overflow: hidden;
+  width: 40%;
+  margin-right: 550px;
+  padding: 20px;
+  margin-top: 100px;
+   
+}
+h1{
+   font-size: 32px;
+    font-family: "Rubik", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 700;
+}
+  form{
+  background-color: #FFFFFF;
+  /* background-color: aquamarine; */
+ align-content: center;
+ width: 80%;
+ margin-right: 60px;
+ height: 350px;
+ border-radius: 8px;
+}
+
+input{
+  width: 50%;
+  padding: 15px;
+  /* margin: 5px 0 22px 0; */
+  display: block; 
+  border: none;
+  background: #f1f1f1;
+  font-size: 10px;
+  font-family: "Rubik", sans-serif;
+  font-style: normal;
+  border-radius: 8px;
+  margin: 12px;
+  margin-right:140px;
+ 
+}
+
+button {
+  background-color: #484A8A;
+  color: white;
+  border: none;
+  padding: 10px;
+  width: 50%;
+  border-radius: 8px;
+  height: 45px;
+  font-size: 14px;
+  font-family: "Rubik", sans-serif;
+  font-style: normal;
+  margin-top: 20px;
+}
+
+
+
+/* Footer CSS */
+footer{
+  font-size: 12px;
+  font-family: "Rubik", sans-serif;
+  font-style: normal;
+  text-align: center;
+  /* margin-top: -20px; */
+  color: #989FA5;
+  margin-top: 500px;
+  }

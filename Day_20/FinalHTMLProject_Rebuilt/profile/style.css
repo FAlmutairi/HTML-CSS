@@ -1,0 +1,169 @@
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background-color: #F1F1F7;
+  color: #333;
+}
+
+/* Header */
+header{
+  height: 70px;
+  width: 100%;
+  background-color: #FFFFFF;
+  overflow: hidden;
+  color: #F1F1F7;
+  display: inline-flexbox;
+  padding: 10px;
+  }
+  .h1-header{
+   
+    margin-right: 50px;
+    margin-top: 8px;
+    font-size: 20px;
+    font-family: "Rubik", sans-serif;
+    font-optical-sizing: auto;
+    border-left: 1px solid #989FA6;
+    padding-left: 20px;
+    color: #474B94;
+   
+    width: 250px;
+    padding: 15px;
+  }
+  .backHome{
+    float: left;
+    color: #989FA5;
+    align-items: center;
+    margin-top: -45px;
+    margin-left: 65px;
+    text-decoration: none;
+    font-size: 12px;
+    font-family: "Rubik", sans-serif;
+    font-optical-sizing: auto;
+    }
+  main{
+    /* background-color: cornflowerblue; */
+    overflow: hidden;
+    width: 100%;
+    height: 100%;
+    align-items: center;
+    text-align: center;
+    margin-top: 0px;
+    }
+    .sectionAll{
+      background-color: #FFFFFF;
+      overflow: hidden;
+      width: 40%;
+      padding: 20px;
+      align-items: center;
+      text-align: center;
+      margin-right: 29%;
+      margin-top: 50px;
+      margin-bottom: 50px;
+      border-radius: 8px;
+      display: flex;
+
+    }
+    .sectionUserInfo{
+      /* background-color: red; */
+      width: 50%;
+      /* margin-top: 25px; */
+      }
+      .imageUser{
+        background-color: blue;
+        width: 200px;
+        height: 200px;
+        border-radius: 50%;
+        margin-right: 90px;
+        margin-top: 25px;
+         overflow: hidden;
+        }
+        .imageU {
+          width: 100%;
+          height: 100%;
+          object-fit: cover;         
+          display: block;
+          }
+
+      .infoUser{
+         /* background-color: blue; */
+         margin: 0px;
+         }
+
+
+         .userName{
+          color: #232C37;
+          font-size: 22px;
+          font-family: "Rubik", sans-serif;
+          font-optical-sizing: auto;
+          font-weight: 700;
+         }
+         .userEmail{
+          color: #989FA6;
+          font-size: 14px;
+          font-family: "Rubik", sans-serif;
+          font-optical-sizing: auto;
+          }
+         .userCuntry{
+          color: #989FA6;
+          font-size: 14px;
+          font-family: "Rubik", sans-serif;
+          font-optical-sizing: auto;
+         }
+
+    .sectionUserInfoUpdate{
+      /* background-color: #474B94; */
+      width: 50%;
+      }
+      .updateInfo-h1{
+          font-size: 24px;
+          font-family: "Rubik", sans-serif;
+          font-optical-sizing: auto;
+          color: #484A8A;
+          }
+      form{
+        /* background-color: red; */
+        display: block;
+        
+        }
+        input{
+          width: 90%;
+          height: 25px;
+          padding: 10px;
+          margin: 8px;
+          border-radius: 8px;
+          border: none;
+          background-color: #F1F1F7;
+          color: #232C37;
+          font-size: 11px;
+          font-family: "Rubik", sans-serif;
+          font-optical-sizing: auto;
+          }
+
+          button{
+            width: 95%;
+            height: 50px;
+            padding: 10px;
+            border-radius: 8px;
+            color: #fff;
+            font-size: 14px;
+            font-family: "Rubik", sans-serif;
+            font-optical-sizing: auto;
+            background-color: #474B94;
+            border: none;
+            margin: 5px;;
+          }
+
+
+
+/* Footer CSS */
+footer{
+  font-size: 12px;
+  font-family: "Rubik", sans-serif;
+  font-style: normal;
+  text-align: center;
+  /* margin-top: -20px; */
+  color: #989FA5;
+  margin-top: 300px;
+  }
+

@@ -1,0 +1,177 @@
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background-color: #F1F1F7;
+  color: #333;
+}
+
+/* Header */
+header{
+  height: 70px;
+  width: 100%;
+  background-color: #FFFFFF;
+  overflow: hidden;
+  color: #F1F1F7;
+  display: inline-flexbox;
+  padding: 10px;
+  }
+  .h1-header{
+     /* background-color: #474B94; */
+    margin-right: 50px;
+    margin-top: 8px;
+    font-size: 20px;
+    font-family: "Rubik", sans-serif;
+    font-optical-sizing: auto;
+    border-left: 1px solid #989FA6;
+    padding-left: 20px;
+    color: #474B94;
+    width: 150px;
+    padding: 15px;
+  }
+  .backHome{
+    float: left;
+    color: #989FA5;
+    align-items: center;
+    margin-top: -45px;
+    margin-left: 65px;
+    text-decoration: none;
+    font-size: 12px;
+    font-family: "Rubik", sans-serif;
+    font-optical-sizing: auto;
+    }
+
+main{ 
+  /* background-color: #232C37; */
+  overflow: hidden;
+  width: 100%;
+  height: 100%;
+  
+  }
+  .sectionOne{
+    /* background-color: cornflowerblue; */
+    overflow: hidden;
+    width: 100%;
+    height: 100%;
+    margin-top: 00px;
+ 
+    }
+    .h2-sectionOne{
+      /* background-color: red; */
+      font-size: 20px;
+      font-family: "Rubik", sans-serif;
+      font-optical-sizing: auto;
+      margin-right: 270px;
+      color: #474B94;
+      margin-top: 60px;
+      }
+    .form{
+      display: flex;
+      margin-right: 250px;
+      }
+    .partOne, .partTwo, .partThree{
+      background-color: #FFFFFF;
+      width: 25%;
+      margin-right: 20px;
+      padding: 10px;
+      border-radius: 8px;
+      margin-top: 20px;;
+      font-size: 14px;
+      font-family: "Rubik", sans-serif;
+      font-optical-sizing: auto;
+      color: #474B94;
+      font-weight: 700;
+    }
+select {
+  padding: 10px 15px;
+  border: 0.5px solid #ccc;
+  border-radius: 8px;
+  background-color: #fff;
+  color: #333;
+  /* outline: none; */
+  /* cursor: pointer; */
+  /* transition: border-color 0.3s ease; */
+  width: 100%;
+  margin-top: 15px;
+  font-size: 14px;
+  font-family: "Rubik", sans-serif;
+  font-optical-sizing: auto;
+  }
+   
+.partTwo{
+ display: inline-block;
+ 
+  }
+  .checkboxAll{
+      display: flex;
+       color: #333;
+  }
+.divCheckboxOne, .divCheckboxTwo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+  font-size: 14px;
+  font-family: "Rubik", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  }
+.divCheckboxTwo{
+  margin-right: 30px;
+}
+.radio{
+  font-size: 14px;
+  font-family: "Rubik", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+}
+
+/* .partThree{
+  background-color: rebeccapurple;
+} */
+
+
+
+
+
+
+
+      button{
+        float: left;
+        margin-top: -40px;
+        margin-left: 300px;
+        border: none;
+        background-color: #474B94;
+        color: #FFFFFF;
+        padding: 10px;
+        border-radius: 8px;
+        font-size: 12px;
+    font-family: "Rubik", sans-serif;
+    font-optical-sizing: auto;
+      }
+
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    /* Footer CSS */
+footer{
+  font-size: 12px;
+  font-family: "Rubik", sans-serif;
+  font-style: normal;
+  text-align: center;
+  /* margin-top: -20px; */
+  color: #989FA5;
+  margin-top: 500px;
+  }
